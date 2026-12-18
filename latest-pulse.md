@@ -1,4 +1,4 @@
-# Resume Loop pulse - 2026-12-14 (UTC)
+# Resume Loop pulse - 2026-12-18 (UTC)
 
 _Automated Windows sweep (verified ATS links). Warm-intro drafts and the Gmail response scan are not part of this automated run; trigger an on-demand pulse in Cowork for those._
 
@@ -10,8 +10,8 @@ _No new roles this run. Nothing to apply to today._
 ## Dedup stats
 
 - Boards scanned: 7
-- Postings seen: 319
-- Dropped (title/role-type/seniority): 314
+- Postings seen: 321
+- Dropped (title/role-type/seniority): 316
 - Dropped (location): 5
 - Dropped (stale/undated, >14d gate): 0
 - Dropped (already seen): 0
